@@ -1,0 +1,14 @@
+#include <stdio.h>
+int main()
+{
+    float a =50, b =60, c =70, d =80, e =90;
+    float g;
+    g = a+b+c+d+e;
+    float sum, percentage;
+    printf("sum of %f and %f and %f and %f and %f is %g\n" ,a,b,c,d,e,g);
+    float h;
+    h = (g/500)*100;
+    printf("percentage of %g is %g\n",g,h);
+    return 0;
+    
+}

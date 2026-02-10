@@ -1,0 +1,8 @@
+#include <stdio.h>
+int main ()
+{   int a = 50;
+    int c;
+    c = (a-32)/9*5;
+    printf("Find %c",c,a);
+    return 0;
+}
