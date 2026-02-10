@@ -1,0 +1,13 @@
+#include <stdio.h>
+int main()
+{
+    float a;
+    a = 5;
+    float b;
+    b = 2*3.14*a;
+    float c;
+    c = 3.14*a*a;
+    printf("circumfrence is %f\n",b);
+    printf("area is %f\n",c);
+    return 0;
+}
